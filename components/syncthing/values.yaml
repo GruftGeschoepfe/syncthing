@@ -67,7 +67,7 @@ persistence:
     type: pvc
     mountPath: "/var/syncthing"
     retain: true
-    size: 100Gi
+    size: 200Gi
     storageClass: cephfs
     accessModes:
       - ReadWriteMany
